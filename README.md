@@ -33,12 +33,12 @@ A REST integration framework that lets an external monitoring tool create Servic
 
 | Item | Details |
 |---|---|
-| Project | 11: REST API Integration Framework |
+| Project | REST API Integration Framework |
 | Category | Integration |
 | Level | Advanced |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | SWETHA |
+| ServiceNow release | AUSTRALIA |
 | Repository | `servicenow-project-11-rest-api-integration` |
 
 ## Business problem
@@ -381,10 +381,5 @@ These tasks can also be created as GitHub Issues.
 - Two simultaneous identical requests could still create duplicates
 - No retry queue in the MVP
 
-### Future work
 
-Start only after all MVP tests pass. Add one improvement that addresses a limitation below.
 
-## Disclaimer
-
-This is an academic learning project built from course starter material in a ServiceNow PDI. It is not a production or client deployment. ServiceNow is a trademark of ServiceNow, Inc.
