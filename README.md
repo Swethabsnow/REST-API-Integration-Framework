@@ -38,7 +38,7 @@ A REST integration framework that lets an external monitoring tool create Servic
 | Level | Advanced |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
 | Author | SWETHA |
-| ServiceNow release | AUSTRALIA |
+| ServiceNow release | Australia |
 | Repository | `servicenow-project-11-rest-api-integration` |
 
 ## Business problem
